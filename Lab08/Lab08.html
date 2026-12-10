@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №8 — Якість повітря</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Моніторинг якості повітря</h1>
+
+        <p class="subtitle">Лабораторна робота №8</p>
+
+        <div class="student-info">
+            <p><strong>Виконав:</strong> Чикунов Ігор Павлович</p>
+            <p><strong>Група:</strong> АВ41</p>
+            <p><strong>Місто:</strong> Чорноморськ</p>
+        </div>
+
+        <div class="location">
+            <h2>Поточний стан повітря</h2>
+            <p>Місто Чорноморськ, Одеська область</p>
+        </div>
+
+        <div class="aqi-block">
+            <p>Загальний індекс якості повітря (AQI)</p>
+            <div id="aqi">—</div>
+            <div id="aqi-description">Очікування даних...</div>
+        </div>
+
+        <h3>Основні показники забруднення</h3>
+
+        <div class="data-grid">
+            <div class="data-item">
+                <span>PM2.5</span>
+                <strong id="pm25">—</strong>
+                <small>мкг/м³</small>
+            </div>
+
+            <div class="data-item">
+                <span>PM10</span>
+                <strong id="pm10">—</strong>
+                <small>мкг/м³</small>
+            </div>
+
+            <div class="data-item">
+                <span>CO</span>
+                <strong id="co">—</strong>
+                <small>мкг/м³</small>
+            </div>
+
+            <div class="data-item">
+                <span>NO₂</span>
+                <strong id="no2">—</strong>
+                <small>мкг/м³</small>
+            </div>
+
+            <div class="data-item">
+                <span>SO₂</span>
+                <strong id="so2">—</strong>
+                <small>мкг/м³</small>
+            </div>
+
+            <div class="data-item">
+                <span>O₃</span>
+                <strong id="o3">—</strong>
+                <small>мкг/м³</small>
+            </div>
+        </div>
+
+        <button id="refreshButton">Оновити дані</button>
+
+        <p id="status">Завантаження інформації...</p>
+        <p id="updateTime"></p>
+    </div>
+</body>
+</html>

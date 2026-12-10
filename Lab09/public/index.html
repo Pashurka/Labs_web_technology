@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Облік програмованих логічних контролерів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Програмовані логічні контролери</h1>
+        <p>Інформаційна система обліку PLC</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Список контролерів</h2>
+
+            <div class="filter">
+                <label for="minInputs">Мінімальна кількість входів:</label>
+                <input type="number" id="minInputs" min="0">
+                <button id="filterButton">Фільтрувати</button>
+                <button id="resetButton">Скинути</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Модель</th>
+                        <th>Виробник</th>
+                        <th>Входи</th>
+                        <th>Виходи</th>
+                        <th>Дії</th>
+                    </tr>
+                </thead>
+                <tbody id="plcTable">
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Додавання контролера</h2>
+
+            <form id="plcForm">
+                <label for="model">Модель:</label>
+                <input type="text" id="model" required>
+
+                <label for="manufacturer">Виробник:</label>
+                <input type="text" id="manufacturer" required>
+
+                <label for="inputs">Кількість входів:</label>
+                <input type="number" id="inputs" min="0" step="1" required>
+
+                <label for="outputs">Кількість виходів:</label>
+                <input type="number" id="outputs" min="0" step="1" required>
+
+                <button type="submit">Додати контролер</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

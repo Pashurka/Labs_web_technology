@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f5;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+h1 {
+    color: #245b91;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+}
+
+.student-info {
+    padding: 10px 15px;
+    background-color: #f5f7f9;
+    border-radius: 5px;
+}
+
+.location {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.aqi-block {
+    text-align: center;
+    padding: 20px;
+    background-color: #eaf2f8;
+    border-radius: 8px;
+}
+
+#aqi {
+    font-size: 48px;
+    font-weight: bold;
+    color: #245b91;
+    margin: 10px;
+}
+
+#aqi-description {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.data-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.data-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 18px 10px;
+    background-color: #f5f7f9;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.data-item strong {
+    font-size: 23px;
+    color: #245b91;
+}
+
+.data-item small {
+    color: #777;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    background-color: #245b91;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #173e65;
+}
+
+button:disabled {
+    background-color: #999;
+    cursor: wait;
+}
+
+#status, #updateTime {
+    text-align: center;
+    color: #666;
+    margin-top: 15px;
+}
+
+@media (max-width: 550px) {
+    .data-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        padding: 15px;
+    }
+}

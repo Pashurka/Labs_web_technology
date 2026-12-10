@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №6 — JavaScript</title>
+</head>
+<body>
+    <h1>Лабораторна робота №6</h1>
+    <h2>Мова сценаріїв JavaScript: базовий синтаксис, умови, цикли та функції</h2>
+
+    <p><strong>Виконав:</strong> Чикунов Ігор Павлович</p>
+    <p><strong>Група:</strong> АВ41</p>
+    <p><strong>Варіант:</strong> 9</p>
+    <p><strong>Порядковий номер у списку групи:</strong> 19</p>
+
+    <p>Результати виконання завдань можна переглянути в консолі браузера
+       (клавіша F12 → Console).</p>
+
+    <script>
+        // Завдання 1. Створення змінних різних типів і виведення їх типів.
+        let studentName = "Чикунов Ігор Павлович";
+        let group = "АВ41";
+        let studentNumber = 19;
+        let isStudent = true;
+        let emptyValue = null;
+        let undefinedValue;
+
+        console.log("Завдання 1. Типи даних змінних:");
+        console.log("studentName:", typeof studentName);
+        console.log("group:", typeof group);
+        console.log("studentNumber:", typeof studentNumber);
+        console.log("isStudent:", typeof isStudent);
+        console.log("emptyValue:", typeof emptyValue);
+        console.log("undefinedValue:", typeof undefinedValue);
+
+        // Завдання 2. Арифметичні операції з двома числами.
+        let firstNumber = 24;
+        let secondNumber = 6;
+
+        console.log("Завдання 2. Арифметичні операції:");
+        console.log("Перше число:", firstNumber);
+        console.log("Друге число:", secondNumber);
+        console.log("Сума:", firstNumber + secondNumber);
+        console.log("Різниця:", firstNumber - secondNumber);
+        console.log("Добуток:", firstNumber * secondNumber);
+        console.log("Частка:", firstNumber / secondNumber);
+
+        // Завдання 3. Визначення знака числа за допомогою if...else.
+        let enteredNumber = Number(prompt("Завдання 3. Введіть число:"));
+
+        if (enteredNumber > 0) {
+            alert("1");
+        } else if (enteredNumber < 0) {
+            alert("-1");
+        } else if (enteredNumber === 0) {
+            alert("0");
+        } else {
+            alert("Введено некоректне значення.");
+        }
+
+        // Завдання 4. Непарні числа від 19 до 100 за допомогою while.
+        console.log("Завдання 4. Непарні числа від 19 до 100 (while):");
+        let numberWhile = 19;
+
+        while (numberWhile <= 100) {
+            console.log(numberWhile);
+            numberWhile += 2;
+        }
+
+        // Завдання 5. Непарні числа від 19 до 100 за допомогою for.
+        console.log("Завдання 5. Непарні числа від 19 до 100 (for):");
+
+        for (let numberFor = 19; numberFor <= 100; numberFor += 2) {
+            console.log(numberFor);
+        }
+
+        // Завдання 6. Варіант 9. Підрахунок входжень символу в рядку.
+        function char_count(text, character) {
+            let count = 0;
+
+            for (let i = 0; i < text.length; i++) {
+                if (text[i] === character) {
+                    count++;
+                }
+            }
+
+            return count;
+        }
+
+        let sampleText = "Веб-технології в робототехніці";
+        let sampleCharacter = "о";
+        let result = char_count(sampleText, sampleCharacter);
+
+        console.log("Завдання 6. Функція char_count():");
+        console.log("Текст:", sampleText);
+        console.log("Символ для пошуку:", sampleCharacter);
+        console.log("Кількість входжень символу:", result);
+    </script>
+</body>
+</html>

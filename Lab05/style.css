@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+/* Верхня панель */
+.header {
+    width: 100%;
+    min-height: 95px;
+    background-color: #55aaa5;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+/* Навігація на Flexbox */
+.navigation {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+}
+
+.navigation a {
+    display: block;
+    padding: 12px 15px;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navigation a:hover {
+    background-color: #444;
+}
+
+/* Заголовок сторінки */
+.page-title {
+    width: 100%;
+    padding: 15px;
+    background-color: #666;
+    color: #fff;
+    text-align: center;
+}
+
+.page-title h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+/* Сітка карток на CSS Grid */
+.works {
+    width: 100%;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* Картка лабораторної роботи */
+.work-card {
+    min-height: 200px;
+    display: grid;
+    grid-template-columns: 35% 65%;
+    background-color: #ddd;
+}
+
+.work-image {
+    min-height: 200px;
+    background-color: #383838;
+    color: #888;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+}
+
+.work-info {
+    min-width: 0;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.work-info h2 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.work-info h2 a {
+    color: #003399;
+    text-decoration: none;
+}
+
+.work-info h2 a:hover {
+    text-decoration: underline;
+}
+
+.work-info h3 {
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.work-info p {
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+/* Футер на Flexbox */
+.footer {
+    width: 100%;
+    min-height: 65px;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 15px;
+    font-size: 12px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+/* Адаптація для планшетів */
+@media (max-width: 900px) {
+    .works {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Адаптація для смартфонів */
+@media (max-width: 600px) {
+    .header {
+        justify-content: center;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .works {
+        grid-template-columns: 1fr;
+    }
+
+    .work-card {
+        grid-template-columns: 30% 70%;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

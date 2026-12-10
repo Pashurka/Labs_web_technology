@@ -1,0 +1,88 @@
+
+/* Форматування всіх абзаців */
+p {
+    font-family: Arial;
+    font-size: 14px;
+    color: blue;
+}
+
+/* Форматування другого абзацу */
+p:nth-of-type(2) {
+    color: green;
+}
+
+/* Форматування четвертого абзацу */
+p:nth-of-type(4) {
+    color: green;
+}
+
+/* Форматування останнього абзацу */
+p:last-of-type {
+    font-family: Calibri;
+}
+
+/* Градієнтний блок */
+.gradient-box {
+    width: 300px;
+    height: 200px;
+    background: linear-gradient(to right, blue, violet);
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px gray;
+
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    font-family: Arial;
+}
+
+/* Навігаційна панель */
+nav {
+    background-color: black;
+    width: 600px;
+}
+
+.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    font-size: 20px;
+}
+
+.menu li a:hover {
+    color: yellow;
+}
+
+/* Випадаюче меню */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: blue;
+    width: 130px;
+}
+
+.submenu li a {
+    padding: 15px 10px;
+    color: white;
+}
+
+/* Відображення підменю при наведенні */
+.menu li:hover .submenu {
+    display: block;
+}

@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "model": "SIMATIC S7-1500",
+        "manufacturer": "Siemens",
+        "inputs": 40,
+        "outputs": 32
+    },
+    {
+        "id": 2,
+        "model": "LOGO! 8",
+        "manufacturer": "Siemens",
+        "inputs": 8,
+        "outputs": 4
+    },
+    {
+        "id": 3,
+        "model": "CP1E",
+        "manufacturer": "Omron",
+        "inputs": 18,
+        "outputs": 12
+    },
+    {
+        "id": 4,
+        "model": "Micro850",
+        "manufacturer": "Allen-Bradley",
+        "inputs": 14,
+        "outputs": 10
+    },
+    {
+        "id": 5,
+        "model": "FX3U",
+        "manufacturer": "Mitsubishi Electric",
+        "inputs": 16,
+        "outputs": 16
+    }
+]
